@@ -516,13 +516,6 @@ footer a:hover {
     gap: 1.4rem;
 }
 
-.top-nav .nav-resume {
-    color: #03151e !important;
-    font-weight: 700;
-    padding: 7px 14px;
-    border-radius: 10px;
-    background: linear-gradient(120deg, var(--accent), var(--accent-2));
-}
 
 .nav-toggle {
     display: none;
@@ -564,11 +557,6 @@ footer a:hover {
         border-bottom: 1px solid rgba(255, 255, 255, 0.06);
     }
 
-    .top-nav .nav-resume {
-        margin-top: 10px;
-        text-align: center;
-        border-bottom: none;
-    }
 }
 
 .live-dot {
@@ -660,10 +648,6 @@ footer a:hover {
     line-height: 1.7;
 }
 
-.edu-line {
-    color: var(--text-muted);
-    margin: 0;
-}
 
 /* ---------- Project cards ---------- */
 .project-card .card-title {
@@ -786,4 +770,74 @@ footer a:hover {
         animation: none !important;
         scroll-behavior: auto !important;
     }
+}
+
+/* ---------- Hero location ---------- */
+.hero-loc {
+    display: block;
+    margin-top: 10px;
+    color: var(--accent-2);
+    font-weight: 600;
+    font-size: 0.92rem;
+}
+
+/* ---------- Education & certifications ---------- */
+.edu-grid {
+    max-width: 860px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.edu-card {
+    height: 100%;
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 20px 22px;
+    backdrop-filter: blur(10px);
+}
+
+.edu-card h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.05rem;
+    margin-bottom: 12px;
+}
+
+.edu-card h3 i {
+    color: var(--accent-2);
+}
+
+.edu-card ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    color: #c6d8f5;
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+.edu-card li + li {
+    margin-top: 10px;
+}
+
+.edu-card li strong {
+    color: #fff;
+    font-weight: 600;
+}
+
+.edu-card li span {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.edu-card a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.edu-card a:hover {
+    color: var(--accent-2);
 }
