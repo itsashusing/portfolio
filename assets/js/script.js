@@ -1,4 +1,19 @@
-AOS.init({ duration: 1000, once: true });
+// Mobile navigation toggle
+(() => {
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('siteNav');
+    if (!toggle || !nav) return;
+    const setOpen = (open) => {
+        nav.classList.toggle('open', open);
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        toggle.innerHTML = open ? '<i class="bi bi-x-lg"></i>' : '<i class="bi bi-list"></i>';
+    };
+    toggle.addEventListener('click', () => setOpen(!nav.classList.contains('open')));
+    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setOpen(false)));
+})();
+
+AOS.init({ duration: 1000, once: true, disable: () => window.matchMedia("(prefers-reduced-motion: reduce)").matches });
 
 // Matter.js setup
 const { Engine, Render, Runner, Bodies, Composite, Mouse, MouseConstraint, Body } = Matter;
