@@ -13,10 +13,11 @@
     box-sizing: border-box;
 }
 
-html,
+/* Clip sideways overflow on body only. Setting overflow on both html and body
+   turns body into its own scroll box, which shows a second scrollbar. */
 body {
     max-width: 100%;
-    overflow-x: hidden;
+    overflow-x: clip;
 }
 
 html {
